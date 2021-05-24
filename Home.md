@@ -1,5 +1,5 @@
 --------
-# 그림그리기 구현
+# Piwigo 한국어 번역 및 그림그리기 도구 추가
 ## 커밋
 ### 커밋시기
 커밋은 언제하는지 적어봅시가.
@@ -11,8 +11,8 @@
 * 용어 2
   * 용어 2-1
 # 문서링크
-[Test](https://github.com/21929143/study)
+[Piwigo](https://github.com/21929143/Piwigo)
 
-[미생성 문서1](https://github.com/21929143/study/wiki/미생성)
+[번역파일 및 그림그리기 참조 소스]https://github.com/21929143/study)
 
-[[미생성 문서2]]
+[]
